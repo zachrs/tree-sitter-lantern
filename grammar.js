@@ -1,6 +1,6 @@
 /**
  * @file Lantern grammer for tree-sitter
- * @author DatAsianBoi123 <contact@datasiqn.com>
+ * @author Zachary Su <contact@datasiqn.com>
  * @license GPL-3.0
  */
 

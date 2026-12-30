@@ -1,4 +1,4 @@
-module github.com/datasianboi123/tree-sitter-lantern.git
+module github.com/zachrs/tree-sitter-lantern.git
 
 go 1.22
 

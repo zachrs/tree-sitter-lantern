@@ -2,12 +2,12 @@
 name = "tree-sitter-lantern"
 description = "Lantern grammer for tree-sitter"
 version = "0.1.0"
-authors = ["DatAsianBoi123 <contact@datasiqn.com>"]
+authors = ["Zachary Su <contact@datasiqn.com>"]
 license = "GPL-3.0"
 readme = "README.md"
 keywords = ["incremental", "parsing", "tree-sitter", "lantern"]
 categories = ["parser-implementations", "parsing", "text-editors"]
-repository = "https://github.com/datasianboi123/tree-sitter-lantern.git"
+repository = "https://github.com/zachrs/tree-sitter-lantern.git"
 edition = "2021"
 autoexamples = false
 

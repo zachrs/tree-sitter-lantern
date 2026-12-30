@@ -13,7 +13,7 @@ classifiers = [
   "Topic :: Text Processing :: Linguistic",
   "Typing :: Typed",
 ]
-authors = [{ name = "DatAsianBoi123", email = "contact@datasiqn.com" }]
+authors = [{ name = "Zachary Su", email = "contact@datasiqn.com" }]
 requires-python = ">=3.10"
 license.text = "GPL-3.0"
 readme = "README.md"
